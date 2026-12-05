@@ -1,0 +1,13 @@
+{
+  "default": {
+    "failFast": false,
+    "paths": ["features/**/*.feature"],
+    "import": [
+      "features/support/*.mjs",
+      "features.import/*.mjs"
+    ],
+    "format": [
+      "summary"
+    ]
+  }
+}
